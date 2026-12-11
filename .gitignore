@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+scripts/qa.mjs
+scripts/quick.mjs
+scripts/fullshots.mjs
+scripts/dbg.mjs
+scripts/dbg2.mjs
+scripts/dbg3.mjs
+scripts/dbg4.mjs
+.DS_Store
