@@ -1,0 +1,23 @@
+{
+  "name": "واحة للتطوير العقاري — Waha Developments",
+  "short_name": "واحة",
+  "description": "مطوّر عقاري مصري — مجتمعات سكنية في القاهرة الجديدة والشيخ زايد. عرض تجريبي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/waha/ar/",
+  "scope": "/waha/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf7f1",
+  "theme_color": "#2b3327",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    { "src": "/waha/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/waha/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/waha/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المشروعات", "url": "/waha/ar/developments/" },
+    { "name": "احجز زيارة", "url": "/waha/ar/visit/" }
+  ]
+}
