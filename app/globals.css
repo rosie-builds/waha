@@ -1316,6 +1316,7 @@ table.data a.cell-link {
   font-size: 1.3rem;
   color: var(--ink);
   letter-spacing: 0.04em;
+  white-space: nowrap;
 }
 
 .slots {
