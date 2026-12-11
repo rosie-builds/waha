@@ -35,6 +35,82 @@ cd /tmp/serve && python3 -m http.server 8099
 # open http://localhost:8099/waha/ar/
 ```
 
+## Screenshots
+
+All captured from the live site (https://rosie-builds.github.io/waha/) at 1440×900 desktop and 390×844 mobile, in Arabic and English.
+
+**Home, Arabic (RTL) — desktop**
+
+![Arabic home page at 1440px](screenshots/01-ar-home-desktop.png)
+
+*Full-bleed hero with the community render, Arabic display type, the stat strip (18 years, 11 communities, 2,400 homes, 94% on-time) and the transparent header over the image.*
+
+**Home, English — desktop**
+
+![English home page at 1440px](screenshots/02-en-home-desktop.png)
+
+*The same page in English: mirrored navigation, Latin typeface, identical structure and content.*
+
+**Developments index with filters, Arabic — desktop**
+
+![Filtered developments index](screenshots/03-ar-developments-filtered.png)
+
+*Filtered to Sheikh Zayed: the result count updates to "2 مشروع من 5" and the grid drops to the two West Cairo developments.*
+
+**Development detail — payment plans, Arabic — desktop**
+
+![Payment plan table](screenshots/04-ar-payment-plans.png)
+
+*The payment-plan table for Waha Gardens: down payment, years, estimated monthly installment, discount and the total after discount on the starting price.*
+
+**Enquiry form returning a demo reference, Arabic — desktop**
+
+![Enquiry form confirmation](screenshots/05-ar-enquiry-reference.png)
+
+*The enquiry form submits in the browser and returns a reference (WH-261211-EUIP) with the next-step copy and the demo notice.*
+
+**Units and prices comparison, Arabic — desktop**
+
+![Units comparison table](screenshots/06-ar-units-comparison.png)
+
+*Every unit type across the five developments in one table, sorted by starting price, each row linking to its development.*
+
+**Development detail, English — desktop**
+
+![English development page](screenshots/07-en-development-desktop.png)
+
+*Waha Heights in English: hero facts, gallery, unit types with m² areas and starting prices.*
+
+**About the developer, Arabic — desktop**
+
+![About page](screenshots/08-ar-about.png)
+
+*Story, the numbers band, milestones from 2008 and the leadership team.*
+
+**Home, Arabic — mobile (390px)**
+
+![Arabic home on mobile](screenshots/09-ar-home-mobile.png)
+
+*Mobile layout: collapsed navigation behind the burger, stacked hero, stats in a two-column grid, no horizontal overflow.*
+
+**Home, English — mobile (390px)**
+
+![English home on mobile](screenshots/10-en-home-mobile.png)
+
+*The English home at 390px, same structure mirrored to LTR.*
+
+**Development detail — mobile (390px)**
+
+![Mobile development page](screenshots/11-ar-development-mobile.png)
+
+*Saraya Waha on mobile: the payment table scrolls inside its own container so the page itself never overflows.*
+
+**404 page**
+
+![Custom 404 page](screenshots/12-404.png)
+
+*The bilingual 404 served by GitHub Pages for any unknown path under /waha/.*
+
 ## Verified
 
 - 24 page loads checked (12 routes × 2 viewports × 2 languages): no horizontal overflow at 1440 or 390, no console errors, no failed requests, every image loaded.
